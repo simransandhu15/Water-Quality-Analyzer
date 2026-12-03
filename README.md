@@ -60,36 +60,6 @@ Water-Quality-Analyzer/
 └── README.md
 ```
 
-*The repository also contains supporting scripts, datasets, and generated analysis results.*
-
-## ⚙️ Installation and Execution
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/simransandhu15/Water-Quality-Analyzer.git
-```
-
-### 2. Open the Project Folder
-
-```bash
-cd Water-Quality-Analyzer
-```
-
-### 3. Install Required Libraries
-
-```bash
-pip install pandas numpy streamlit plotly
-```
-
-### 4. Run the Dashboard
-
-```bash
-python -m streamlit run app.py
-```
-
-The dashboard will open in your default web browser.
-
 ## 📊 Analysis Modules
 
 1. Overview
@@ -120,8 +90,7 @@ The dashboard will open in your default web browser.
 
 ## 👩‍💻 Author
 
-**Simran Sandhu**
+**Simran Sandhu** 
+**Tanvi Khanna**
 
 ---
-
-*This project is developed for academic and learning purposes. The current dashboard provides data analysis and visualization; it does not independently certify water as safe or unsafe for drinking.*
