@@ -1,0 +1,43 @@
+Feature,Available Values,Missing Values,Availability Percentage,Variance,Feature Score
+Potential of Hydrogen (pH),32,9,78.04878048780488,0.24289314516129018,0.7804878048780488
+Electric Conductivity (μS/cm),26,15,63.41463414634146,73966.25846153845,0.6341463414634146
+Dissolved oxygen (mg/L),18,23,43.90243902439025,8.122352941176473,0.4390243902439025
+Total Alkalinity (mg/L as CaCO3),14,27,34.146341463414636,4207.912087912088,0.34146341463414637
+Total Dissolved Solids (mg/L),14,27,34.146341463414636,6947.450549450548,0.34146341463414637
+Total Hardness (mgCaCO3/L),14,27,34.146341463414636,798.7692307692307,0.34146341463414637
+Hardness_Magnesium (mg/L as CaCO3),14,27,34.146341463414636,297.84615384615387,0.34146341463414637
+Hardness Calcium (mgCaCO3/L),14,27,34.146341463414636,1192.2857142857142,0.34146341463414637
+Nitrate N (mgN/L),14,27,34.146341463414636,3.413021978021978,0.34146341463414637
+Chloride (mg/L),14,27,34.146341463414636,317.41208791208794,0.34146341463414637
+Amonia N (mgN/L),12,29,29.268292682926827,0.6553060606060606,0.2926829268292683
+Turbidity (NTU),11,30,26.82926829268293,79.428,0.2682926829268293
+Iron(mg/L),7,34,17.073170731707318,4.159858333333334,0.17073170731707318
+Zinc (mg/L),7,34,17.073170731707318,0.13751090476190475,0.17073170731707318
+State LGD Code_chemical,41,0,100.0,0.0,0.0
+District LGD Code_chemical,41,0,100.0,0.0,0.0
+Carbonate (mg/L),0,41,0.0,,0.0
+Calcium (mg/L),0,41,0.0,,0.0
+Fluoride (mg/L),0,41,0.0,,0.0
+Boron (mg/L),0,41,0.0,,0.0
+Nitrite N+Nitrate N (mgN/L),0,41,0.0,,0.0
+Sulphate (mg/L),0,41,0.0,,0.0
+Total Phosphorus (mgP/L),0,41,0.0,,0.0
+Bicarbonate (mg/L),0,41,0.0,,0.0
+Magnesium (mg/L),0,41,0.0,,0.0
+Potassium (mg/L),0,41,0.0,,0.0
+Mercury(mg/L),0,41,0.0,,0.0
+Arsenic (mg/L),0,41,0.0,,0.0
+Cadmium (mg/L),0,41,0.0,,0.0
+Chromium (mg/L),0,41,0.0,,0.0
+Sodium (mg/L),0,41,0.0,,0.0
+Lead (mg/L),0,41,0.0,,0.0
+Nickel (mg/L),0,41,0.0,,0.0
+Manganese (mg/L),0,41,0.0,,0.0
+Nitrate (mg/L),0,41,0.0,,0.0
+Sodium Adsorption Ratio (%),0,41,0.0,,0.0
+State LGD Code_physical,41,0,100.0,0.0,0.0
+Copper (mg/L),0,41,0.0,,0.0
+District LGD Code_physical,41,0,100.0,0.0,0.0
+Odour,0,41,0.0,,0.0
+Temperature (ºC),0,41,0.0,,0.0
+Total Solids (mg/L),0,41,0.0,,0.0

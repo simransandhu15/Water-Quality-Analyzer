@@ -1,0 +1,42 @@
+﻿Source_Row_Index,Parameter_Cohort,Available_WQI_Parameter_Count,Station,Data_Acquisition_Time,Has_TDS,Has_Turbidity,Has_Chloride,Has_Total_Alkalinity,Has_Total_Hardness,Has_Ammonia_N,Has_Nitrate_N,Has_pH,Has_Dissolved_Oxygen,Has_Electrical_Conductivity
+0,pH + Dissolved_Oxygen,2,GHAGGAR AT D/S DHAKANSU NALLAH PUNJAB,07-01-2021 08:30,False,False,False,False,False,False,False,True,True,False
+1,pH + Dissolved_Oxygen,2,GHAGGAR AT D/S DHAKANSU NALLAH PUNJAB,03-02-2021 08:30,False,False,False,False,False,False,False,True,True,False
+2,pH + Dissolved_Oxygen,2,GHAGGAR AT D/S DHAKANSU NALLAH PUNJAB,04-03-2021 08:30,False,False,False,False,False,False,False,True,True,False
+3,pH + Dissolved_Oxygen,2,GHAGGAR AT U/S DHAKANSU NALLAH PUNJAB,07-01-2021 08:30,False,False,False,False,False,False,False,True,True,False
+4,pH + Dissolved_Oxygen,2,GHAGGAR AT U/S DHAKANSU NALLAH PUNJAB,03-02-2021 08:30,False,False,False,False,False,False,False,True,True,False
+5,pH + Dissolved_Oxygen,2,GHAGGAR AT U/S DHAKANSU NALLAH PUNJAB,04-03-2021 08:30,False,False,False,False,False,False,False,True,True,False
+6,TDS + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,7,GROUND WATER FROM DADU MAJRA CHANDIGARH,20-04-2021 08:30,True,False,True,True,True,False,True,True,False,True
+7,TDS + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,7,GROUND WATER FROM DADU MAJRA CHANDIGARH,05-10-2021 08:30,True,False,True,True,True,False,True,True,False,True
+8,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,8,GROUND WATER FROM DHANAS VILLAGE CHANDIGARH,20-04-2021 08:30,True,True,True,True,True,False,True,True,False,True
+9,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,8,GROUND WATER FROM DHANAS VILLAGE CHANDIGARH,05-10-2021 08:30,True,True,True,True,True,False,True,True,False,True
+10,TDS + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,7,GROUND WATER FROM PALSORA VILLAGE CHANDIGARH,20-04-2021 08:30,True,False,True,True,True,False,True,True,False,True
+11,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,8,GROUND WATER FROM PALSORA VILLAGE CHANDIGARH,05-10-2021 08:30,True,True,True,True,True,False,True,True,False,True
+12,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,8,GROUND WATER FROM SECTOR 15 CHANDIGARH,20-04-2021 08:30,True,True,True,True,True,False,True,True,False,True
+13,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,8,GROUND WATER FROM SECTOR 15 CHANDIGARH,05-10-2021 08:30,True,True,True,True,True,False,True,True,False,True
+14,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,8,GROUND WATER FROM SECTOR 22 CHANDIGARH,20-04-2021 08:30,True,True,True,True,True,False,True,True,False,True
+15,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,8,GROUND WATER FROM SECTOR 22 CHANDIGARH,05-10-2021 08:30,True,True,True,True,True,False,True,True,False,True
+16,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,8,GROUND WATER FROM SECTOR 34 CHANDIGARH,20-04-2021 08:30,True,True,True,True,True,False,True,True,False,True
+17,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,8,GROUND WATER FROM SECTOR 34 CHANDIGARH,05-10-2021 08:30,True,True,True,True,True,False,True,True,False,True
+18,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,8,GROUND WATER FROM SECTOR 47 CHANDIGARH,20-04-2021 08:30,True,True,True,True,True,False,True,True,False,True
+19,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,8,GROUND WATER FROM SECTOR 47 CHANDIGARH,05-10-2021 08:30,True,True,True,True,True,False,True,True,False,True
+20,NO_MAPPED_PARAMETERS,0,N-CHOE (ATTAWA CHOE) CHANDIGARH,08-01-2021 08:30,False,False,False,False,False,False,False,False,False,False
+21,NO_MAPPED_PARAMETERS,0,N-CHOE (ATTAWA CHOE) CHANDIGARH,01-02-2021 08:30,False,False,False,False,False,False,False,False,False,False
+22,NO_MAPPED_PARAMETERS,0,N-CHOE (ATTAWA CHOE) CHANDIGARH,12-03-2021 08:30,False,False,False,False,False,False,False,False,False,False
+23,NO_MAPPED_PARAMETERS,0,PATIALA KI RAO CHANDIGARH,15-01-2021 08:30,False,False,False,False,False,False,False,False,False,False
+24,NO_MAPPED_PARAMETERS,0,PATIALA KI RAO CHANDIGARH,08-02-2021 08:30,False,False,False,False,False,False,False,False,False,False
+25,NO_MAPPED_PARAMETERS,0,PATIALA KI RAO CHANDIGARH,08-03-2021 08:30,False,False,False,False,False,False,False,False,False,False
+26,NO_MAPPED_PARAMETERS,0,SUKHNA CHOE CHANDIGARH,05-01-2021 08:30,False,False,False,False,False,False,False,False,False,False
+27,NO_MAPPED_PARAMETERS,0,SUKHNA CHOE CHANDIGARH,02-02-2021 08:30,False,False,False,False,False,False,False,False,False,False
+28,NO_MAPPED_PARAMETERS,0,SUKHNA CHOE CHANDIGARH,05-03-2021 08:30,False,False,False,False,False,False,False,False,False,False
+29,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,05-01-2021 08:30,False,False,False,False,False,True,False,True,True,True
+30,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,01-02-2021 08:30,False,False,False,False,False,True,False,True,True,True
+31,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,05-03-2021 08:30,False,False,False,False,False,True,False,True,True,True
+32,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,09-04-2021 08:30,False,False,False,False,False,True,False,True,True,True
+33,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,17-05-2021 08:30,False,False,False,False,False,True,False,True,True,True
+34,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,07-06-2021 08:30,False,False,False,False,False,True,False,True,True,True
+35,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,09-07-2021 08:30,False,False,False,False,False,True,False,True,True,True
+36,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,03-08-2021 08:30,False,False,False,False,False,True,False,True,True,True
+37,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,07-09-2021 08:30,False,False,False,False,False,True,False,True,True,True
+38,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,01-10-2021 08:30,False,False,False,False,False,True,False,True,True,True
+39,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,09-11-2021 08:30,False,False,False,False,False,True,False,True,True,True
+40,Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,4,SUKHNA LAKE CHANDIGARH,03-12-2021 08:30,False,False,False,False,False,True,False,True,True,True

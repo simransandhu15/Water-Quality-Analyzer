@@ -1,0 +1,36 @@
+STEP 12 - WQI ENGINEERING REPORT
+=======================================================
+Input file: integrated_water_quality.csv
+Dataset records: 41
+Dataset columns: 75
+WQI parameters matched: 8
+Matched parameters: TDS, Turbidity, Chloride, Total_Alkalinity, Total_Hardness, Ammonia_N, Nitrate_N, pH
+Missing parameter mappings: None
+Rows with a calculated WQI: 14
+Rows with insufficient data: 27
+Rows requiring low-coverage review: 14
+
+WQI descriptive statistics:
+Mean WQI: 375.858
+Median WQI: 138.108
+Minimum WQI: 9.874
+Maximum WQI: 1534.490
+
+WQI category counts:
+INSUFFICIENT_DATA: 27
+LOW_COVERAGE_REVIEW: 14
+
+Method notes:
+- Weighted Arithmetic WQI: WQI = sum(Wi * Qi) / sum(Wi).
+- Unit weight: Wi = K / Si; K = 1 / sum(1 / Si).
+- Concentration quality rating: Qi = ((Vi - Vi_ideal) / (Si - Vi_ideal)) * 100.
+- pH uses a two-sided rating around ideal pH 7.0 and BIS range 6.5-8.5.
+- Nitrate-N values are converted to nitrate as NO3 using factor 4.43.
+- Missing values are not imputed; weights are renormalized over available parameters.
+- WQI comparisons are less reliable when parameter coverage differs between rows.
+- LOW_COVERAGE_REVIEW rows must not be treated as final drinking-water labels.
+- WQI is a screening index, not proof of potability; microbiological testing is absent.
+
+References:
+1. BIS IS 10500:2012, Drinking Water - Specification, with amendments.
+2. Weighted Arithmetic WQI method (Horton, 1965; Brown et al., 1972).

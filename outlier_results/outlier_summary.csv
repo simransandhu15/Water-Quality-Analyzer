@@ -1,0 +1,11 @@
+Feature,Q1,Q3,IQR,Lower Bound,Upper Bound,Observed Outliers,Imputed Estimates Outside Bounds
+Electric Conductivity (μS/cm),267.25,726.75,459.5,-422.0,1416.0,0,0
+Potential of Hydrogen (pH),7.175,7.725,0.5499999999999998,6.35,8.549999999999999,2,0
+Dissolved oxygen (mg/L),3.4749999999999996,9.275,5.800000000000001,-5.225000000000001,17.975,0,0
+Total Dissolved Solids (mg/L),382.5,481.0,98.5,234.75,628.75,0,0
+Chloride (mg/L),22.25,47.75,25.5,-16.0,86.0,0,0
+Total Alkalinity (mg/L as CaCO3),259.0,349.0,90.0,124.0,484.0,0,0
+Nitrate N (mgN/L),2.75,4.3500000000000005,1.6000000000000005,0.3499999999999992,6.750000000000002,2,0
+Total Hardness (mgCaCO3/L),202.0,245.0,43.0,137.5,309.5,0,0
+Hardness Calcium (mgCaCO3/L),112.5,138.5,26.0,73.5,177.5,2,0
+Hardness_Magnesium (mg/L as CaCO3),84.5,97.0,12.5,65.75,115.75,2,0

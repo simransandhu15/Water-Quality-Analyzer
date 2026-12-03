@@ -1,0 +1,11 @@
+﻿,TDS,Turbidity,Chloride,Total_Alkalinity,Total_Hardness,Ammonia_N,Nitrate_N,pH,Dissolved_Oxygen,Electrical_Conductivity
+TDS,14,11,14,14,14,0,14,14,0,14
+Turbidity,11,11,11,11,11,0,11,11,0,11
+Chloride,14,11,14,14,14,0,14,14,0,14
+Total_Alkalinity,14,11,14,14,14,0,14,14,0,14
+Total_Hardness,14,11,14,14,14,0,14,14,0,14
+Ammonia_N,0,0,0,0,0,12,0,12,12,12
+Nitrate_N,14,11,14,14,14,0,14,14,0,14
+pH,14,11,14,14,14,12,14,32,18,26
+Dissolved_Oxygen,0,0,0,0,0,12,0,18,18,12
+Electrical_Conductivity,14,11,14,14,14,12,14,26,12,26

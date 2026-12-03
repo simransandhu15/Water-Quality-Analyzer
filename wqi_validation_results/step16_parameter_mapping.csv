@@ -1,0 +1,8 @@
+﻿Parameter,Source_Column,Available_Values,Weighting_Standard_Si,Ideal_Value_V0,Unit
+TDS,Total Dissolved Solids (mg/L),14,500.0,0.0,mg/L
+Turbidity,Turbidity (NTU),11,1.0,0.0,NTU
+Chloride,Chloride (mg/L),14,250.0,0.0,mg/L
+Total_Alkalinity,Total Alkalinity (mg/L as CaCO3),14,200.0,0.0,mg/L as CaCO3
+Total_Hardness,Total Hardness (mgCaCO3/L),14,200.0,0.0,mg/L as CaCO3
+Nitrate_N,Nitrate N (mgN/L),14,45.0,0.0,mg/L as NO3
+pH,Potential of Hydrogen (pH),32,8.5,7.0,pH units

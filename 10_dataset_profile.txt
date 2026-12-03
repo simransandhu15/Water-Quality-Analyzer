@@ -1,0 +1,249 @@
+WATER QUALITY DATASET PROFILE
+==================================================
+
+Dataset Shape: (41, 75)
+
+ALL COLUMNS:
+1. SlNo_chemical
+2. Station
+3. Agency_chemical
+4. State LGD Code_chemical
+5. State_chemical
+6. District LGD Code_chemical
+7. District_chemical
+8. Tehsil_chemical
+9. Block_chemical
+10. Village_chemical
+11. River_chemical
+12. Basin_chemical
+13. Tributary_chemical
+14. Subtributary_chemical
+15. SubSubtributary_chemical
+16. Local River_chemical
+17. Latitude_chemical
+18. Longitude_chemical
+19. Data Acquisition Time
+20. Amonia N (mgN/L)
+21. Boron (mg/L)
+22. Carbonate (mg/L)
+23. Calcium (mg/L)
+24. Chloride (mg/L)
+25. Dissolved oxygen (mg/L)
+26. Total Dissolved Solids (mg/L)
+27. Fluoride (mg/L)
+28. Bicarbonate (mg/L)
+29. Potassium (mg/L)
+30. Magnesium (mg/L)
+31. Sodium (mg/L)
+32. Nitrite N+Nitrate N (mgN/L)
+33. Potential of Hydrogen (pH)
+34. Sulphate (mg/L)
+35. Total Phosphorus (mgP/L)
+36. Arsenic (mg/L)
+37. Total Alkalinity (mg/L as CaCO3)
+38. Cadmium (mg/L)
+39. Chromium (mg/L)
+40. Iron(mg/L)
+41. Hardness Calcium (mgCaCO3/L)
+42. Mercury(mg/L)
+43. Hardness_Magnesium (mg/L as CaCO3)
+44. Total Hardness (mgCaCO3/L)
+45. Manganese (mg/L)
+46. Nitrate N (mgN/L)
+47. Nickel (mg/L)
+48. Lead (mg/L)
+49. Zinc (mg/L)
+50. Sodium Adsorption Ratio (%)
+51. Nitrate (mg/L)
+52. Copper (mg/L)
+53. SlNo_physical
+54. Agency_physical
+55. State LGD Code_physical
+56. State_physical
+57. District LGD Code_physical
+58. District_physical
+59. Tehsil_physical
+60. Block_physical
+61. Village_physical
+62. River_physical
+63. Basin_physical
+64. Tributary_physical
+65. Subtributary_physical
+66. SubSubtributary_physical
+67. Local River_physical
+68. Latitude_physical
+69. Longitude_physical
+70. Electric Conductivity (μS/cm)
+71. Colour
+72. Odour
+73. Turbidity (NTU)
+74. Temperature (ºC)
+75. Total Solids (mg/L)
+
+DATA TYPES:
+SlNo_chemical                           int64
+Station                                   str
+Agency_chemical                           str
+State LGD Code_chemical                 int64
+State_chemical                            str
+District LGD Code_chemical              int64
+District_chemical                         str
+Tehsil_chemical                           str
+Block_chemical                            str
+Village_chemical                          str
+River_chemical                            str
+Basin_chemical                            str
+Tributary_chemical                        str
+Subtributary_chemical                     str
+SubSubtributary_chemical                  str
+Local River_chemical                      str
+Latitude_chemical                     float64
+Longitude_chemical                    float64
+Data Acquisition Time                     str
+Amonia N (mgN/L)                      float64
+Boron (mg/L)                          float64
+Carbonate (mg/L)                      float64
+Calcium (mg/L)                        float64
+Chloride (mg/L)                       float64
+Dissolved oxygen (mg/L)               float64
+Total Dissolved Solids (mg/L)         float64
+Fluoride (mg/L)                       float64
+Bicarbonate (mg/L)                    float64
+Potassium (mg/L)                      float64
+Magnesium (mg/L)                      float64
+Sodium (mg/L)                         float64
+Nitrite N+Nitrate N (mgN/L)           float64
+Potential of Hydrogen (pH)            float64
+Sulphate (mg/L)                       float64
+Total Phosphorus (mgP/L)              float64
+Arsenic (mg/L)                        float64
+Total Alkalinity (mg/L as CaCO3)      float64
+Cadmium (mg/L)                        float64
+Chromium (mg/L)                       float64
+Iron(mg/L)                            float64
+Hardness Calcium (mgCaCO3/L)          float64
+Mercury(mg/L)                         float64
+Hardness_Magnesium (mg/L as CaCO3)    float64
+Total Hardness (mgCaCO3/L)            float64
+Manganese (mg/L)                      float64
+Nitrate N (mgN/L)                     float64
+Nickel (mg/L)                         float64
+Lead (mg/L)                           float64
+Zinc (mg/L)                           float64
+Sodium Adsorption Ratio (%)           float64
+Nitrate (mg/L)                        float64
+Copper (mg/L)                         float64
+SlNo_physical                           int64
+Agency_physical                           str
+State LGD Code_physical                 int64
+State_physical                            str
+District LGD Code_physical              int64
+District_physical                         str
+Tehsil_physical                           str
+Block_physical                            str
+Village_physical                          str
+River_physical                            str
+Basin_physical                            str
+Tributary_physical                        str
+Subtributary_physical                     str
+SubSubtributary_physical                  str
+Local River_physical                      str
+Latitude_physical                     float64
+Longitude_physical                    float64
+Electric Conductivity (μS/cm)         float64
+Colour                                    str
+Odour                                 float64
+Turbidity (NTU)                       float64
+Temperature (ºC)                      float64
+Total Solids (mg/L)                   float64
+
+NUMERICAL COLUMNS:
+['SlNo_chemical', 'State LGD Code_chemical', 'District LGD Code_chemical', 'Latitude_chemical', 'Longitude_chemical', 'Amonia N (mgN/L)', 'Boron (mg/L)', 'Carbonate (mg/L)', 'Calcium (mg/L)', 'Chloride (mg/L)', 'Dissolved oxygen (mg/L)', 'Total Dissolved Solids (mg/L)', 'Fluoride (mg/L)', 'Bicarbonate (mg/L)', 'Potassium (mg/L)', 'Magnesium (mg/L)', 'Sodium (mg/L)', 'Nitrite N+Nitrate N (mgN/L)', 'Potential of Hydrogen (pH)', 'Sulphate (mg/L)', 'Total Phosphorus (mgP/L)', 'Arsenic (mg/L)', 'Total Alkalinity (mg/L as CaCO3)', 'Cadmium (mg/L)', 'Chromium (mg/L)', 'Iron(mg/L)', 'Hardness Calcium (mgCaCO3/L)', 'Mercury(mg/L)', 'Hardness_Magnesium (mg/L as CaCO3)', 'Total Hardness (mgCaCO3/L)', 'Manganese (mg/L)', 'Nitrate N (mgN/L)', 'Nickel (mg/L)', 'Lead (mg/L)', 'Zinc (mg/L)', 'Sodium Adsorption Ratio (%)', 'Nitrate (mg/L)', 'Copper (mg/L)', 'SlNo_physical', 'State LGD Code_physical', 'District LGD Code_physical', 'Latitude_physical', 'Longitude_physical', 'Electric Conductivity (μS/cm)', 'Odour', 'Turbidity (NTU)', 'Temperature (ºC)', 'Total Solids (mg/L)']
+
+MISSING VALUES:
+SlNo_chemical                          0
+Station                                0
+Agency_chemical                        0
+State LGD Code_chemical                0
+State_chemical                         0
+District LGD Code_chemical             0
+District_chemical                      0
+Tehsil_chemical                        0
+Block_chemical                         0
+Village_chemical                       0
+River_chemical                         0
+Basin_chemical                         0
+Tributary_chemical                     0
+Subtributary_chemical                  0
+SubSubtributary_chemical               0
+Local River_chemical                   0
+Latitude_chemical                      0
+Longitude_chemical                     0
+Data Acquisition Time                  0
+Amonia N (mgN/L)                      29
+Boron (mg/L)                          41
+Carbonate (mg/L)                      41
+Calcium (mg/L)                        41
+Chloride (mg/L)                       27
+Dissolved oxygen (mg/L)               23
+Total Dissolved Solids (mg/L)         27
+Fluoride (mg/L)                       41
+Bicarbonate (mg/L)                    41
+Potassium (mg/L)                      41
+Magnesium (mg/L)                      41
+Sodium (mg/L)                         41
+Nitrite N+Nitrate N (mgN/L)           41
+Potential of Hydrogen (pH)             9
+Sulphate (mg/L)                       41
+Total Phosphorus (mgP/L)              41
+Arsenic (mg/L)                        41
+Total Alkalinity (mg/L as CaCO3)      27
+Cadmium (mg/L)                        41
+Chromium (mg/L)                       41
+Iron(mg/L)                            34
+Hardness Calcium (mgCaCO3/L)          27
+Mercury(mg/L)                         41
+Hardness_Magnesium (mg/L as CaCO3)    27
+Total Hardness (mgCaCO3/L)            27
+Manganese (mg/L)                      41
+Nitrate N (mgN/L)                     27
+Nickel (mg/L)                         41
+Lead (mg/L)                           41
+Zinc (mg/L)                           34
+Sodium Adsorption Ratio (%)           41
+Nitrate (mg/L)                        41
+Copper (mg/L)                         41
+SlNo_physical                          0
+Agency_physical                        0
+State LGD Code_physical                0
+State_physical                         0
+District LGD Code_physical             0
+District_physical                      0
+Tehsil_physical                        0
+Block_physical                         0
+Village_physical                       0
+River_physical                         0
+Basin_physical                         0
+Tributary_physical                     0
+Subtributary_physical                  0
+SubSubtributary_physical               0
+Local River_physical                   0
+Latitude_physical                      0
+Longitude_physical                     0
+Electric Conductivity (μS/cm)         15
+Colour                                27
+Odour                                 41
+Turbidity (NTU)                       30
+Temperature (ºC)                      41
+Total Solids (mg/L)                   41
+
+STATISTICAL SUMMARY:
+       SlNo_chemical  State LGD Code_chemical  District LGD Code_chemical  Latitude_chemical  Longitude_chemical  Amonia N (mgN/L)  Boron (mg/L)  Carbonate (mg/L)  Calcium (mg/L)  Chloride (mg/L)  Dissolved oxygen (mg/L)  Total Dissolved Solids (mg/L)  Fluoride (mg/L)  Bicarbonate (mg/L)  Potassium (mg/L)  Magnesium (mg/L)  Sodium (mg/L)  Nitrite N+Nitrate N (mgN/L)  Potential of Hydrogen (pH)  Sulphate (mg/L)  Total Phosphorus (mgP/L)  Arsenic (mg/L)  Total Alkalinity (mg/L as CaCO3)  Cadmium (mg/L)  Chromium (mg/L)  Iron(mg/L)  Hardness Calcium (mgCaCO3/L)  Mercury(mg/L)  Hardness_Magnesium (mg/L as CaCO3)  Total Hardness (mgCaCO3/L)  Manganese (mg/L)  Nitrate N (mgN/L)  Nickel (mg/L)  Lead (mg/L)  Zinc (mg/L)  Sodium Adsorption Ratio (%)  Nitrate (mg/L)  Copper (mg/L)  SlNo_physical  State LGD Code_physical  District LGD Code_physical  Latitude_physical  Longitude_physical  Electric Conductivity (μS/cm)  Odour  Turbidity (NTU)  Temperature (ºC)  Total Solids (mg/L)
+count      41.000000                     41.0                        41.0          41.000000           41.000000         12.000000           0.0               0.0             0.0        14.000000                18.000000                      14.000000              0.0                 0.0               0.0               0.0            0.0                          0.0                   32.000000              0.0                       0.0             0.0                         14.000000             0.0              0.0    7.000000                     14.000000            0.0                            14.00000                   14.000000               0.0          14.000000            0.0          0.0     7.000000                          0.0             0.0            0.0      41.000000                     41.0                        41.0          41.000000           41.000000                      26.000000    0.0        11.000000               0.0                  0.0
+mean       37.024390                      4.0                        44.0          30.742635           76.776284          1.271667           NaN               NaN             NaN        36.214286                 7.033333                     431.285714              NaN                 NaN               NaN               NaN            NaN                          NaN                    7.503125              NaN                       NaN             NaN                        310.285714             NaN              NaN    1.260000                    133.857143            NaN                            88.00000                  222.000000               NaN           4.007143            NaN          NaN     0.344286                          NaN             NaN            NaN      21.000000                      4.0                        44.0          30.742635           76.776284                     515.461538    NaN         8.000000               NaN                  NaN
+std        15.581219                      0.0                         0.0           0.020510            0.035197          0.809510           NaN               NaN             NaN        17.816063                 2.849974                      83.351368              NaN                 NaN               NaN               NaN            NaN                          NaN                    0.492842              NaN                       NaN             NaN                         64.868421             NaN              NaN    2.039573                     34.529491            NaN                            17.25822                   28.262506               NaN           1.847437            NaN          NaN     0.370825                          NaN             NaN            NaN      11.979149                      0.0                         0.0           0.020510            0.035197                     271.967385    NaN         8.912239               NaN                  NaN
+min         1.000000                      4.0                        44.0          30.694747           76.724600          0.480000           NaN               NaN             NaN        15.000000                 2.900000                     306.000000              NaN                 NaN               NaN               NaN            NaN                          NaN                    6.900000              NaN                       NaN             NaN                        224.000000             NaN              NaN    0.015000                    100.000000            NaN                            44.00000                  172.000000               NaN           1.800000            NaN          NaN     0.061000                          NaN             NaN            NaN       1.000000                      4.0                        44.0          30.694747           76.724600                     208.000000    NaN         1.200000               NaN                  NaN
+25%        29.000000                      4.0                        44.0          30.734050           76.749260          0.657500           NaN               NaN             NaN        22.250000                 3.475000                     382.500000              NaN                 NaN               NaN               NaN            NaN                          NaN                    7.175000              NaN                       NaN             NaN                        259.000000             NaN              NaN    0.197500                    112.500000            NaN                            84.50000                  202.000000               NaN           2.750000            NaN          NaN     0.086000                          NaN             NaN            NaN      11.000000                      4.0                        44.0          30.734050           76.749260                     267.250000    NaN         2.050000               NaN                  NaN
+50%        39.000000                      4.0                        44.0          30.742139           76.769719          1.150000           NaN               NaN             NaN        33.500000                 7.950000                     428.000000              NaN                 NaN               NaN               NaN            NaN                          NaN                    7.350000              NaN                       NaN             NaN                        291.000000             NaN              NaN    0.350000                    125.000000            NaN                            89.00000                  214.000000               NaN           3.800000            NaN          NaN     0.185000                          NaN             NaN            NaN      21.000000                      4.0                        44.0          30.742139           76.769719                     527.500000    NaN         5.700000               NaN                  NaN
+75%        49.000000                      4.0                        44.0          30.759546           76.818756          1.485000           NaN               NaN             NaN        47.750000                 9.275000                     481.000000              NaN                 NaN               NaN               NaN            NaN                          NaN                    7.725000              NaN                       NaN             NaN                        349.000000             NaN              NaN    1.180000                    138.500000            NaN                            97.00000                  245.000000               NaN           4.350000            NaN          NaN     0.496000                          NaN             NaN            NaN      31.000000                      4.0                        44.0          30.759546           76.818756                     726.750000    NaN         8.650000               NaN                  NaN
+max        59.000000                      4.0                        44.0          30.776019           76.818756          3.170000           NaN               NaN             NaN        74.000000                10.300000                     570.000000              NaN                 NaN               NaN               NaN            NaN                          NaN                    8.700000              NaN                       NaN             NaN                        426.000000             NaN              NaN    5.700000                    220.000000            NaN                           118.00000                  266.000000               NaN           8.400000            NaN          NaN     1.000000                          NaN             NaN            NaN      41.000000                      4.0                        44.0          30.776019           76.818756                    1042.000000    NaN        26.000000               NaN                  NaN

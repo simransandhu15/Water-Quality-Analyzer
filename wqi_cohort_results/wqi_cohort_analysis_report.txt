@@ -1,0 +1,49 @@
+STEP 14 - WQI COHORT ANALYSIS REPORT
+============================================================
+Input file: integrated_water_quality.csv
+Dataset records: 41
+Dataset columns: 75
+Station column detected: Station
+Date column detected: Data Acquisition Time
+
+PARAMETER MAPPING AND AVAILABILITY:
+- TDS: Total Dissolved Solids (mg/L) | 14/41 available (34.15%)
+- Turbidity: Turbidity (NTU) | 11/41 available (26.83%)
+- Chloride: Chloride (mg/L) | 14/41 available (34.15%)
+- Total_Alkalinity: Total Alkalinity (mg/L as CaCO3) | 14/41 available (34.15%)
+- Total_Hardness: Total Hardness (mgCaCO3/L) | 14/41 available (34.15%)
+- Ammonia_N: Amonia N (mgN/L) | 12/41 available (29.27%)
+- Nitrate_N: Nitrate N (mgN/L) | 14/41 available (34.15%)
+- pH: Potential of Hydrogen (pH) | 32/41 available (78.05%)
+- Dissolved_Oxygen: Dissolved oxygen (mg/L) | 18/41 available (43.9%)
+- Electrical_Conductivity: Electric Conductivity (μS/cm) | 26/41 available (63.41%)
+
+MOST COMMON EXACT PARAMETER COHORTS:
+- 12 rows (29.27%): Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity
+- 11 rows (26.83%): TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity
+- 9 rows (21.95%): NO_MAPPED_PARAMETERS
+- 6 rows (14.63%): pH + Dissolved_Oxygen
+- 3 rows (7.32%): TDS + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity
+
+CANDIDATE COHORT CHECKS:
+- Seven core chemical/physical parameters: 11 rows with all listed parameters; 14 rows with at least 4 parameters (where applicable).
+- Ammonia-N + pH: 12 rows with all listed parameters; 0 rows with at least 4 parameters (where applicable).
+
+IMPORTANT METHOD NOTES:
+- A cohort is a group of rows with the same observed parameter-availability pattern.
+- This script does not impute missing values or calculate/recalculate WQI.
+- Parameter co-availability counts show how many rows contain both measurements.
+- Different cohorts should not be compared as if they had identical measurement coverage.
+- A candidate cohort is not automatically a valid drinking-water classification group.
+- Verify station, sampling date, sample identity, units and source metadata before
+  combining or comparing measurements.
+
+OUTPUT FILES:
+- cohort_parameter_mapping.csv
+- cohort_parameter_availability.csv
+- parameter_coavailability_counts.csv
+- parameter_cohort_summary.csv
+- row_cohort_assignments.csv
+- step12_parameter_coverage_threshold_audit.csv
+- candidate_cohort_checks.csv
+- wqi_parameter_missingness_heatmap.png

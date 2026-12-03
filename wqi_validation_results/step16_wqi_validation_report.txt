@@ -1,0 +1,67 @@
+STEP 16 - WQI MATHEMATICAL VALIDATION & CORRECTION REPORT
+====================================================================
+Input file: integrated_water_quality.csv
+Dataset records: 41
+Complete seven-parameter cohort records: 11
+Rows excluded due to missing one or more core parameters: 30
+
+CORRECTION APPLIED:
+- Step 15 used pH standard Si = 1.5 in inverse-standard weighting.
+- Step 16 uses pH weighting standard Si = 8.5.
+- pH ideal value remains 7.0.
+- pH rating remains two-sided using lower limit 6.5 and upper limit 8.5.
+- The pH rating distance (1.5) is not used as the inverse-standard weight denominator.
+
+FORMULAS:
+- Wi = K / Si; K = 1 / sum(1 / Si).
+- Qi for concentration parameters = ((Vi - V0) / (Si - V0)) * 100.
+- pH Qi = (7 - observed pH) / (7 - 6.5) * 100 when pH < 7.
+- pH Qi = (observed pH - 7) / (8.5 - 7) * 100 when pH >= 7.
+- WQI = sum(Wi * Qi) / sum(Wi).
+- Nitrate-N converted to nitrate as NO3 using factor 4.43.
+
+CORRECTED NORMALIZED WEIGHTS:
+- TDS: 0.1730% (Si=500.0)
+- Turbidity: 86.5150% (Si=1.0)
+- Chloride: 0.3461% (Si=250.0)
+- Total_Alkalinity: 0.4326% (Si=200.0)
+- Total_Hardness: 0.4326% (Si=200.0)
+- Nitrate_N: 1.9226% (Si=45.0)
+- pH: 10.1782% (Si=8.5)
+
+CORRECTED WQI STATISTICS:
+Mean: 695.117
+Median: 495.144
+Minimum: 105.572
+Maximum: 2253.848
+
+CORRECTED CATEGORY COUNTS:
+- UNSUITABLE: 11
+
+STEP 15 VS STEP 16 COMPARISON:
+Rows matched to Step 15: 11
+Rows with changed indicative category: 2
+Mean Step 15 WQI: 474.393
+Mean corrected WQI: 695.117
+Mean WQI change: 220.723
+
+INTERPRETATION AND LIMITATIONS:
+- This is a mathematical correction to the seven-parameter cohort method.
+- The corrected index is not directly comparable with the Step 12 eight-parameter WQI.
+- Indicative WQI bands are not BIS regulatory categories.
+- WQI is a screening index, not proof of potability.
+- Microbiological testing is absent.
+- Only complete measured records are used; no imputation is performed.
+- The cohort is small; results are descriptive and do not support robust ML training.
+- Weighting standard choices and the WQI method should be documented in the project.
+
+OUTPUT FILES:
+- corrected_core_wqi_comparison.csv
+- corrected_core_wqi_quality_ratings.csv
+- corrected_core_wqi_weights.csv
+- corrected_core_wqi_contributions.csv
+- parameter_contribution_summary.csv
+- corrected_wqi_category_counts.csv
+- old_vs_corrected_wqi.png (if Step 15 comparison available)
+- corrected_core_wqi_distribution.png
+- step16_wqi_validation_report.txt

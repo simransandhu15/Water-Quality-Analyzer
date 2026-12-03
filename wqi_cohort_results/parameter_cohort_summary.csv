@@ -1,0 +1,6 @@
+﻿Parameter_Cohort,Sample_Count,Percent_of_Dataset
+Ammonia_N + pH + Dissolved_Oxygen + Electrical_Conductivity,12,29.27
+TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,11,26.83
+NO_MAPPED_PARAMETERS,9,21.95
+pH + Dissolved_Oxygen,6,14.63
+TDS + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH + Electrical_Conductivity,3,7.32

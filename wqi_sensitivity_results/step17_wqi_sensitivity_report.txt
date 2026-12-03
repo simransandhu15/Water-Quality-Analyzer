@@ -1,0 +1,74 @@
+STEP 17 - WQI SENSITIVITY & ROBUSTNESS ANALYSIS REPORT
+========================================================================
+Step 16 records analysed: 11
+Parameters in Step 16 baseline: 7
+
+BASELINE RECONSTRUCTION CHECK:
+- Maximum absolute difference from Step 16 WQI: 0.0000000000
+- Small floating-point differences are expected.
+
+STEP 16 NORMALIZED WEIGHTS:
+- TDS: 0.1730%
+- Turbidity: 86.5150%
+- Chloride: 0.3461%
+- Total_Alkalinity: 0.4326%
+- Total_Hardness: 0.4326%
+- Nitrate_N: 1.9226%
+- pH: 10.1782%
+
+MEAN WEIGHTED CONTRIBUTION SHARE:
+- Turbidity: 99.57% of mean WQI (mean Qi=800.000)
+- pH: 0.14% of mean WQI (mean Qi=9.697)
+- Nitrate_N: 0.10% of mean WQI (mean Qi=34.903)
+- Total_Alkalinity: 0.10% of mean WQI (mean Qi=154.182)
+- Total_Hardness: 0.07% of mean WQI (mean Qi=111.727)
+- TDS: 0.02% of mean WQI (mean Qi=82.909)
+- Chloride: 0.01% of mean WQI (mean Qi=13.127)
+
+SCENARIO RESULTS:
+- Step16_Baseline: mean=695.117, median=495.144, min=105.572, max=2253.848
+- Equal_Weights: mean=172.364, median=145.254, min=68.483, max=426.126
+- SquareRoot_Weights: mean=477.686, median=344.827, min=83.575, max=1513.706
+- Exclude_Turbidity: mean=22.226, median=20.675, min=13.007, max=33.932
+- Leave_Out_TDS: mean=696.178, median=495.805, min=105.632, max=2257.623
+- Leave_Out_Turbidity: mean=22.226, median=20.675, min=13.007, max=33.932
+- Leave_Out_Chloride: mean=697.485, median=496.760, min=105.891, max=2261.654
+- Leave_Out_Total_Alkalinity: mean=697.467, median=496.665, min=105.388, max=2263.102
+- Leave_Out_Total_Hardness: mean=697.651, median=496.721, min=105.596, max=2263.267
+- Leave_Out_Nitrate_N: mean=708.059, median=504.329, min=107.120, max=2296.640
+- Leave_Out_pH: mean=772.786, median=551.251, min=117.535, max=2506.979
+
+CATEGORY STABILITY VS STEP 16:
+- Step16_Baseline: 11 matching, 0 changed, stability=100.00%
+- Equal_Weights: 6 matching, 5 changed, stability=54.55%
+- SquareRoot_Weights: 9 matching, 2 changed, stability=81.82%
+- Exclude_Turbidity: 0 matching, 11 changed, stability=0.00%
+- Leave_Out_TDS: 11 matching, 0 changed, stability=100.00%
+- Leave_Out_Turbidity: 0 matching, 11 changed, stability=0.00%
+- Leave_Out_Chloride: 11 matching, 0 changed, stability=100.00%
+- Leave_Out_Total_Alkalinity: 11 matching, 0 changed, stability=100.00%
+- Leave_Out_Total_Hardness: 11 matching, 0 changed, stability=100.00%
+- Leave_Out_Nitrate_N: 11 matching, 0 changed, stability=100.00%
+- Leave_Out_pH: 11 matching, 0 changed, stability=100.00%
+
+INTERPRETATION NOTES:
+- Leave-one-parameter-out results show how the index changes when one input is removed and remaining weights are renormalized.
+- Equal and square-root weighting are alternative sensitivity scenarios, not replacements for the Step 16 method.
+- Excluding turbidity is a diagnostic scenario only; it is not automatically a preferred WQI.
+- Category bands are indicative literature-style bands, not BIS categories.
+- WQI is a screening index and does not establish potability.
+- Microbiological testing is absent from the supplied dataset.
+- The analysis uses the same complete measured cohort; no missing values are imputed.
+- With only 11 complete records, findings are descriptive and should not be generalized.
+
+OUTPUT FILES:
+- step16_baseline_recalculation_check.csv
+- parameter_contribution_sensitivity.csv
+- wqi_scenario_summary.csv
+- row_level_sensitivity_results.csv
+- category_stability_summary.csv
+- scenario_parameter_weights.csv
+- parameter_contribution_sensitivity.png
+- wqi_scenario_mean_comparison.png
+- wqi_category_stability.png
+- step17_wqi_sensitivity_report.txt

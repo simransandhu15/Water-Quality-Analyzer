@@ -1,0 +1,7 @@
+Parameter,Original Measurements,Missing Values,Original Data Percentage,Minimum,Maximum,Mean
+SlNo_chemical,27,0,100.0,1.0,59.0,39.888888888888886
+SlNo_physical,27,0,100.0,1.0,41.0,24.88888888888889
+Potential of Hydrogen (pH),18,9,66.67,6.9,8.7,7.7777777777777795
+Dissolved oxygen (mg/L),18,9,66.67,2.9,10.3,7.033333333333334
+Amonia N (mgN/L),12,15,44.44,0.48,3.17,1.2716666666666667
+Electric Conductivity (μS/cm),12,15,44.44,208.0,295.0,254.66666666666666

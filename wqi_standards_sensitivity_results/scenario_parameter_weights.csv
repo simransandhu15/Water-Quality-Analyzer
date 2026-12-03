@@ -1,0 +1,15 @@
+﻿Scenario,Scenario_Description,Parameter,Standard_Si,Normalized_Weight,Normalized_Weight_Percent
+Turbidity_1_NTU_Acceptable,1 NTU acceptable-limit scenario,TDS,500.0,0.0017302994662082697,0.17302994662082696
+Turbidity_1_NTU_Acceptable,1 NTU acceptable-limit scenario,Turbidity,1.0,0.8651497331041348,86.51497331041348
+Turbidity_1_NTU_Acceptable,1 NTU acceptable-limit scenario,Chloride,250.0,0.0034605989324165394,0.3460598932416539
+Turbidity_1_NTU_Acceptable,1 NTU acceptable-limit scenario,Total_Alkalinity,200.0,0.004325748665520674,0.4325748665520674
+Turbidity_1_NTU_Acceptable,1 NTU acceptable-limit scenario,Total_Hardness,200.0,0.004325748665520674,0.4325748665520674
+Turbidity_1_NTU_Acceptable,1 NTU acceptable-limit scenario,Nitrate_N,45.0,0.01922554962453633,1.922554962453633
+Turbidity_1_NTU_Acceptable,1 NTU acceptable-limit scenario,pH,8.5,0.10178232154166292,10.178232154166292
+Turbidity_5_NTU_Conditional_Permissible,5 NTU conditional permissible-limit scenario,TDS,500.0,0.005620041140170438,0.5620041140170438
+Turbidity_5_NTU_Conditional_Permissible,5 NTU conditional permissible-limit scenario,Turbidity,5.0,0.5620041140170438,56.20041140170437
+Turbidity_5_NTU_Conditional_Permissible,5 NTU conditional permissible-limit scenario,Chloride,250.0,0.011240082280340876,1.1240082280340875
+Turbidity_5_NTU_Conditional_Permissible,5 NTU conditional permissible-limit scenario,Total_Alkalinity,200.0,0.014050102850426094,1.4050102850426094
+Turbidity_5_NTU_Conditional_Permissible,5 NTU conditional permissible-limit scenario,Total_Hardness,200.0,0.014050102850426094,1.4050102850426094
+Turbidity_5_NTU_Conditional_Permissible,5 NTU conditional permissible-limit scenario,Nitrate_N,45.0,0.062444901557449306,6.244490155744931
+Turbidity_5_NTU_Conditional_Permissible,5 NTU conditional permissible-limit scenario,pH,8.5,0.3305906553041434,33.05906553041434

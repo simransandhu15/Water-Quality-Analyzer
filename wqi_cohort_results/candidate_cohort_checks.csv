@@ -1,0 +1,3 @@
+﻿Candidate_Cohort,Parameters,Rows_with_all_parameters,Rows_with_at_least_4_parameters
+Seven core chemical/physical parameters,TDS + Turbidity + Chloride + Total_Alkalinity + Total_Hardness + Nitrate_N + pH,11,14
+Ammonia-N + pH,Ammonia_N + pH,12,0

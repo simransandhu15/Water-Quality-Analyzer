@@ -1,0 +1,76 @@
+,Missing Values,Missing Percentage
+Block_chemical,41,100.0
+River_chemical,41,100.0
+Village_chemical,41,100.0
+Boron (mg/L),41,100.0
+Carbonate (mg/L),41,100.0
+Calcium (mg/L),41,100.0
+Local River_chemical,41,100.0
+SubSubtributary_chemical,41,100.0
+Subtributary_chemical,41,100.0
+Tributary_chemical,41,100.0
+Basin_chemical,41,100.0
+Odour,41,100.0
+River_physical,41,100.0
+Village_physical,41,100.0
+Block_physical,41,100.0
+Basin_physical,41,100.0
+Subtributary_physical,41,100.0
+SubSubtributary_physical,41,100.0
+Local River_physical,41,100.0
+Fluoride (mg/L),41,100.0
+Total Phosphorus (mgP/L),41,100.0
+Sulphate (mg/L),41,100.0
+Nitrite N+Nitrate N (mgN/L),41,100.0
+Sodium (mg/L),41,100.0
+Magnesium (mg/L),41,100.0
+Potassium (mg/L),41,100.0
+Bicarbonate (mg/L),41,100.0
+Chromium (mg/L),41,100.0
+Cadmium (mg/L),41,100.0
+Mercury(mg/L),41,100.0
+Arsenic (mg/L),41,100.0
+Tributary_physical,41,100.0
+Sodium Adsorption Ratio (%),41,100.0
+Nickel (mg/L),41,100.0
+Manganese (mg/L),41,100.0
+Temperature (ºC),41,100.0
+Total Solids (mg/L),41,100.0
+Copper (mg/L),41,100.0
+Nitrate (mg/L),41,100.0
+Lead (mg/L),41,100.0
+Zinc (mg/L),34,82.93
+Iron(mg/L),34,82.93
+Turbidity (NTU),30,73.17
+Amonia N (mgN/L),29,70.73
+Chloride (mg/L),27,65.85
+Total Dissolved Solids (mg/L),27,65.85
+Nitrate N (mgN/L),27,65.85
+Colour,27,65.85
+Hardness_Magnesium (mg/L as CaCO3),27,65.85
+Total Alkalinity (mg/L as CaCO3),27,65.85
+Hardness Calcium (mgCaCO3/L),27,65.85
+Total Hardness (mgCaCO3/L),27,65.85
+Dissolved oxygen (mg/L),23,56.1
+Electric Conductivity (μS/cm),15,36.59
+Potential of Hydrogen (pH),9,21.95
+State LGD Code_chemical,0,0.0
+SlNo_chemical,0,0.0
+Station,0,0.0
+Agency_chemical,0,0.0
+Tehsil_chemical,0,0.0
+State_chemical,0,0.0
+District LGD Code_chemical,0,0.0
+District_chemical,0,0.0
+Latitude_chemical,0,0.0
+Data Acquisition Time,0,0.0
+Longitude_chemical,0,0.0
+SlNo_physical,0,0.0
+Tehsil_physical,0,0.0
+District_physical,0,0.0
+District LGD Code_physical,0,0.0
+State_physical,0,0.0
+State LGD Code_physical,0,0.0
+Agency_physical,0,0.0
+Latitude_physical,0,0.0
+Longitude_physical,0,0.0

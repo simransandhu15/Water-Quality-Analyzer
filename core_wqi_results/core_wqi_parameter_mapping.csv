@@ -1,0 +1,8 @@
+﻿Parameter,Source_Column,Available_Values_in_Dataset,Standard,Ideal_Value,Unit,Conversion
+TDS,Total Dissolved Solids (mg/L),14,500.0,0.0,mg/L,None
+Turbidity,Turbidity (NTU),11,1.0,0.0,NTU,None
+Chloride,Chloride (mg/L),14,250.0,0.0,mg/L,None
+Total_Alkalinity,Total Alkalinity (mg/L as CaCO3),14,200.0,0.0,mg/L as CaCO3,None
+Total_Hardness,Total Hardness (mgCaCO3/L),14,200.0,0.0,mg/L as CaCO3,None
+Nitrate_N,Nitrate N (mgN/L),14,45.0,0.0,mg/L as NO3,Nitrate-N x 4.43 to nitrate as NO3
+pH,Potential of Hydrogen (pH),32,1.5,7.0,pH units,"Two-sided rating: lower limit 6.5, upper limit 8.5"

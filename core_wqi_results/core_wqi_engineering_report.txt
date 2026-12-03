@@ -1,0 +1,58 @@
+STEP 15 - COHORT-SPECIFIC CORE WQI ENGINEERING REPORT
+================================================================
+Input file: integrated_water_quality.csv
+Dataset records: 41
+Core parameters required: 7
+Core parameters: TDS, Turbidity, Chloride, Total_Alkalinity, Total_Hardness, Nitrate_N, pH
+Rows with all seven core parameters: 11
+Rows excluded from this core cohort: 30
+Rows with a calculated core WQI: 11
+
+WEIGHTING METHOD:
+- Weighted Arithmetic WQI: WQI = sum(Wi * Qi) / sum(Wi).
+- Wi = K / Si; K = 1 / sum(1 / Si).
+- Concentration Qi = ((Vi - Vi_ideal) / (Si - Vi_ideal)) * 100.
+- Nitrate-N is converted to nitrate (NO3) using factor 4.43.
+- pH uses a two-sided rating around ideal pH 7.0, lower limit 6.5
+  and upper limit 8.5.
+- Weights are recalculated using only the seven selected core parameters.
+
+NORMALIZED PARAMETER WEIGHTS:
+- TDS: 0.1173% (standard=500.0, unit=mg/L)
+- Turbidity: 58.6548% (standard=1.0, unit=NTU)
+- Chloride: 0.2346% (standard=250.0, unit=mg/L)
+- Total_Alkalinity: 0.2933% (standard=200.0, unit=mg/L as CaCO3)
+- Total_Hardness: 0.2933% (standard=200.0, unit=mg/L as CaCO3)
+- Nitrate_N: 1.3034% (standard=45.0, unit=mg/L as NO3)
+- pH: 39.1032% (standard=1.5, unit=pH units)
+
+CORE WQI DESCRIPTIVE STATISTICS:
+Mean Core WQI: 474.393
+Median Core WQI: 335.694
+Minimum Core WQI: 71.575
+Maximum Core WQI: 1534.490
+
+INDICATIVE CATEGORY COUNTS:
+- UNSUITABLE: 9
+- POOR: 1
+- VERY_POOR: 1
+
+IMPORTANT LIMITATIONS:
+- This seven-parameter Core WQI is a separate cohort-specific index.
+- It is not directly comparable with the previous eight-parameter Step 12 WQI.
+- The category bands are indicative literature-style bands, not BIS categories.
+- WQI is a screening index, not proof of potability.
+- Microbiological testing is absent from this dataset.
+- Only complete measured records are used; no values are imputed.
+- Small cohort size limits generalization and does not support robust ML training.
+- Check the source metadata and sample identity before interpreting comparisons.
+
+OUTPUT FILES:
+- core_water_quality_index.csv
+- core_wqi_quality_ratings.csv
+- core_wqi_weight_contributions.csv
+- core_wqi_weights.csv
+- core_wqi_category_counts.csv
+- core_wqi_distribution.png (if eligible records exist)
+- core_wqi_category_distribution.png (if eligible records exist)
+- core_wqi_parameter_mapping.csv

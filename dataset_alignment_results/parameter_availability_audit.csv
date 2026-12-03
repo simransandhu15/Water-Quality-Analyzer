@@ -1,0 +1,77 @@
+﻿Dataset,Parameter_Column,Available_Values,Missing_Values,Availability_Percent
+integrated,Amonia N (mgN/L),12,29,29.27
+integrated,Boron (mg/L),0,41,0.0
+integrated,Carbonate (mg/L),0,41,0.0
+integrated,Calcium (mg/L),0,41,0.0
+integrated,Chloride (mg/L),14,27,34.15
+integrated,Dissolved oxygen (mg/L),18,23,43.9
+integrated,Total Dissolved Solids (mg/L),14,27,34.15
+integrated,Fluoride (mg/L),0,41,0.0
+integrated,Bicarbonate (mg/L),0,41,0.0
+integrated,Potassium (mg/L),0,41,0.0
+integrated,Magnesium (mg/L),0,41,0.0
+integrated,Sodium (mg/L),0,41,0.0
+integrated,Nitrite N+Nitrate N (mgN/L),0,41,0.0
+integrated,Potential of Hydrogen (pH),32,9,78.05
+integrated,Sulphate (mg/L),0,41,0.0
+integrated,Total Phosphorus (mgP/L),0,41,0.0
+integrated,Arsenic (mg/L),0,41,0.0
+integrated,Total Alkalinity (mg/L as CaCO3),14,27,34.15
+integrated,Cadmium (mg/L),0,41,0.0
+integrated,Chromium (mg/L),0,41,0.0
+integrated,Iron(mg/L),7,34,17.07
+integrated,Hardness Calcium (mgCaCO3/L),14,27,34.15
+integrated,Hardness_Magnesium (mg/L as CaCO3),14,27,34.15
+integrated,Total Hardness (mgCaCO3/L),14,27,34.15
+integrated,Manganese (mg/L),0,41,0.0
+integrated,Nitrate N (mgN/L),14,27,34.15
+integrated,Nickel (mg/L),0,41,0.0
+integrated,Lead (mg/L),0,41,0.0
+integrated,Zinc (mg/L),7,34,17.07
+integrated,Sodium Adsorption Ratio (%),0,41,0.0
+integrated,Nitrate (mg/L),0,41,0.0
+integrated,Copper (mg/L),0,41,0.0
+integrated,Electric Conductivity (μS/cm),26,15,63.41
+integrated,Colour,0,41,0.0
+integrated,Odour,0,41,0.0
+integrated,Turbidity (NTU),11,30,26.83
+integrated,Temperature (ºC),0,41,0.0
+integrated,Total Solids (mg/L),0,41,0.0
+chemical,Amonia N (mgN/L),12,47,20.34
+chemical,Boron (mg/L),0,59,0.0
+chemical,Carbonate (mg/L),0,59,0.0
+chemical,Calcium (mg/L),0,59,0.0
+chemical,Chloride (mg/L),14,45,23.73
+chemical,Dissolved oxygen (mg/L),36,23,61.02
+chemical,Total Dissolved Solids (mg/L),14,45,23.73
+chemical,Fluoride (mg/L),0,59,0.0
+chemical,Bicarbonate (mg/L),0,59,0.0
+chemical,Potassium (mg/L),0,59,0.0
+chemical,Magnesium (mg/L),0,59,0.0
+chemical,Sodium (mg/L),0,59,0.0
+chemical,Nitrite N+Nitrate N (mgN/L),0,59,0.0
+chemical,Potential of Hydrogen (pH),50,9,84.75
+chemical,Sulphate (mg/L),0,59,0.0
+chemical,Total Phosphorus (mgP/L),0,59,0.0
+chemical,Arsenic (mg/L),0,59,0.0
+chemical,Total Alkalinity (mg/L as CaCO3),14,45,23.73
+chemical,Cadmium (mg/L),0,59,0.0
+chemical,Chromium (mg/L),0,59,0.0
+chemical,Iron(mg/L),7,52,11.86
+chemical,Hardness Calcium (mgCaCO3/L),14,45,23.73
+chemical,Hardness_Magnesium (mg/L as CaCO3),14,45,23.73
+chemical,Total Hardness (mgCaCO3/L),14,45,23.73
+chemical,Manganese (mg/L),0,59,0.0
+chemical,Nitrate N (mgN/L),14,45,23.73
+chemical,Nickel (mg/L),0,59,0.0
+chemical,Lead (mg/L),0,59,0.0
+chemical,Zinc (mg/L),7,52,11.86
+chemical,Sodium Adsorption Ratio (%),0,59,0.0
+chemical,Nitrate (mg/L),0,59,0.0
+chemical,Copper (mg/L),0,59,0.0
+physical,Electric Conductivity (μS/cm),26,15,63.41
+physical,Colour,0,41,0.0
+physical,Odour,0,41,0.0
+physical,Turbidity (NTU),11,30,26.83
+physical,Temperature (ºC),0,41,0.0
+physical,Total Solids (mg/L),0,41,0.0

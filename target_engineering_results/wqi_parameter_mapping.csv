@@ -1,0 +1,9 @@
+﻿WQI_Parameter,Matched_Source_Column,BIS_Acceptable_Limit,Unit,Unit_Weight,Conversion
+TDS,Total Dissolved Solids (mg/L),500.0,mg/L,0.000539827255278311,None
+Turbidity,Turbidity (NTU),1.0,NTU,0.2699136276391555,None
+Chloride,Chloride (mg/L),250.0,mg/L,0.001079654510556622,None
+Total_Alkalinity,Total Alkalinity (mg/L as CaCO3),200.0,mg/L as CaCO3,0.0013495681381957775,None
+Total_Hardness,Total Hardness (mgCaCO3/L),200.0,mg/L as CaCO3,0.0013495681381957775,None
+Ammonia_N,Amonia N (mgN/L),0.5,mg N/L,0.539827255278311,None
+Nitrate_N,Nitrate N (mgN/L),45.0,mg/L as NO3 (converted from N),0.005998080614203456,Nitrate-N x 4.43 to nitrate as NO3
+pH,Potential of Hydrogen (pH),6.5 to 8.5,pH units,0.17994241842610367,Two-sided rating around ideal pH 7.0

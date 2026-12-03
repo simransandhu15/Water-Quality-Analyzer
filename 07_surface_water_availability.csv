@@ -1,0 +1,11 @@
+Parameter,Total Records,Original Values,Imputed Values,Original Data Percentage
+Electric Conductivity (μS/cm),27,12,15,44.44
+Potential of Hydrogen (pH),27,18,9,66.67
+Dissolved oxygen (mg/L),27,18,9,66.67
+Total Dissolved Solids (mg/L),27,0,27,0.0
+Chloride (mg/L),27,0,27,0.0
+Total Alkalinity (mg/L as CaCO3),27,0,27,0.0
+Nitrate N (mgN/L),27,0,27,0.0
+Total Hardness (mgCaCO3/L),27,0,27,0.0
+Hardness Calcium (mgCaCO3/L),27,0,27,0.0
+Hardness_Magnesium (mg/L as CaCO3),27,0,27,0.0

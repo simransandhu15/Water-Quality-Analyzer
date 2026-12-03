@@ -1,0 +1,13 @@
+Feature,Available Values,Missing Values,Missing Percentage
+Amonia N (mgN/L),12,29,70.73
+Chloride (mg/L),14,27,65.85
+Dissolved oxygen (mg/L),18,23,56.1
+Total Dissolved Solids (mg/L),14,27,65.85
+Potential of Hydrogen (pH),32,9,21.95
+Total Alkalinity (mg/L as CaCO3),14,27,65.85
+Hardness Calcium (mgCaCO3/L),14,27,65.85
+Hardness_Magnesium (mg/L as CaCO3),14,27,65.85
+Total Hardness (mgCaCO3/L),14,27,65.85
+Nitrate N (mgN/L),14,27,65.85
+Electric Conductivity (μS/cm),26,15,36.59
+Turbidity (NTU),11,30,73.17

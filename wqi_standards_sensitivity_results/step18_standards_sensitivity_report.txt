@@ -1,0 +1,90 @@
+STEP 18 - DRINKING WATER STANDARDS SENSITIVITY ANALYSIS REPORT
+============================================================================
+Step 16 complete-cohort records analysed: 11
+Core parameters: 7
+
+SCENARIOS:
+- Scenario A: turbidity weighting/rating standard = 1 NTU.
+- Scenario B: turbidity weighting/rating standard = 5 NTU.
+- 1 NTU is treated as the acceptable-limit scenario.
+- 5 NTU is treated as a conditional permissible-limit scenario.
+- Verify the applicable BIS edition, amendments and regulatory context before final submission.
+
+METHOD:
+- For each scenario, Wi = K / Si and K = 1 / sum(1 / Si).
+- Turbidity Qi is recalculated as (measured turbidity / scenario Si) * 100.
+- Qi for the other six parameters is retained from the validated Step 16 calculation.
+- WQI = sum(Wi * Qi) / sum(Wi).
+- Same 11 complete records are used in both scenarios; no imputation.
+
+SCENARIO SUMMARY:
+- Turbidity_1_NTU_Acceptable:
+  Mean WQI = 695.117
+  Median WQI = 495.144
+  Minimum WQI = 105.572
+  Maximum WQI = 2253.848
+  Turbidity normalized weight = 86.5150%
+  Turbidity share of mean WQI = 99.57%
+- Turbidity_5_NTU_Conditional_Permissible:
+  Mean WQI = 99.655
+  Median WQI = 70.591
+  Minimum WQI = 19.185
+  Maximum WQI = 306.725
+  Turbidity normalized weight = 56.2004%
+  Turbidity share of mean WQI = 90.23%
+
+NORMALIZED PARAMETER WEIGHTS BY SCENARIO:
+- Turbidity_1_NTU_Acceptable:
+  TDS: 0.1730% (Si=500.0)
+  Turbidity: 86.5150% (Si=1.0)
+  Chloride: 0.3461% (Si=250.0)
+  Total_Alkalinity: 0.4326% (Si=200.0)
+  Total_Hardness: 0.4326% (Si=200.0)
+  Nitrate_N: 1.9226% (Si=45.0)
+  pH: 10.1782% (Si=8.5)
+- Turbidity_5_NTU_Conditional_Permissible:
+  TDS: 0.5620% (Si=500.0)
+  Turbidity: 56.2004% (Si=5.0)
+  Chloride: 1.1240% (Si=250.0)
+  Total_Alkalinity: 1.4050% (Si=200.0)
+  Total_Hardness: 1.4050% (Si=200.0)
+  Nitrate_N: 6.2445% (Si=45.0)
+  pH: 33.0591% (Si=8.5)
+
+CATEGORY DISTRIBUTION:
+- Turbidity_1_NTU_Acceptable | EXCELLENT: 0 (0.00%)
+- Turbidity_1_NTU_Acceptable | GOOD: 0 (0.00%)
+- Turbidity_1_NTU_Acceptable | POOR: 0 (0.00%)
+- Turbidity_1_NTU_Acceptable | VERY_POOR: 0 (0.00%)
+- Turbidity_1_NTU_Acceptable | UNSUITABLE: 11 (100.00%)
+- Turbidity_5_NTU_Conditional_Permissible | EXCELLENT: 1 (9.09%)
+- Turbidity_5_NTU_Conditional_Permissible | GOOD: 4 (36.36%)
+- Turbidity_5_NTU_Conditional_Permissible | POOR: 1 (9.09%)
+- Turbidity_5_NTU_Conditional_Permissible | VERY_POOR: 2 (18.18%)
+- Turbidity_5_NTU_Conditional_Permissible | UNSUITABLE: 3 (27.27%)
+
+CATEGORY STABILITY BETWEEN SCENARIOS:
+- Matching categories: 3
+- Changed categories: 8
+- Stability: 27.27%
+
+LIMITATIONS:
+- This is a sensitivity experiment, not a change to the selected Step 16 baseline.
+- The 5 NTU scenario represents a conditional permissible limit and must not be presented as the routine acceptable target.
+- The selected WQI category bands are indicative literature-style bands, not BIS categories.
+- WQI is a screening index and does not prove potability.
+- Microbiological testing is absent.
+- Only 11 complete records are available; results are descriptive and have limited generalizability.
+- The chosen standard affects both the parameter weight and its quality rating in this scenario comparison.
+
+OUTPUT FILES:
+- turbidity_standard_row_comparison.csv
+- scenario_parameter_weights.csv
+- scenario_parameter_contributions.csv
+- turbidity_standard_scenario_summary.csv
+- scenario_category_distribution.csv
+- scenario_category_stability.csv
+- turbidity_standard_wqi_boxplot.png
+- turbidity_standard_weight_comparison.png
+- turbidity_standard_category_comparison.png
+- step18_standards_sensitivity_report.txt

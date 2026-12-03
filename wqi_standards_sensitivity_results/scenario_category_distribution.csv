@@ -1,0 +1,11 @@
+﻿Scenario,WQI_Category,Sample_Count,Percentage
+Turbidity_1_NTU_Acceptable,EXCELLENT,0,0.0
+Turbidity_1_NTU_Acceptable,GOOD,0,0.0
+Turbidity_1_NTU_Acceptable,POOR,0,0.0
+Turbidity_1_NTU_Acceptable,VERY_POOR,0,0.0
+Turbidity_1_NTU_Acceptable,UNSUITABLE,11,100.0
+Turbidity_5_NTU_Conditional_Permissible,EXCELLENT,1,9.090909090909092
+Turbidity_5_NTU_Conditional_Permissible,GOOD,4,36.36363636363637
+Turbidity_5_NTU_Conditional_Permissible,POOR,1,9.090909090909092
+Turbidity_5_NTU_Conditional_Permissible,VERY_POOR,2,18.181818181818183
+Turbidity_5_NTU_Conditional_Permissible,UNSUITABLE,3,27.27272727272727

@@ -1,0 +1,12 @@
+﻿Scenario,Samples,Categories_Matching_Step16,Categories_Changed_From_Step16,Category_Stability_Percent
+Step16_Baseline,11,11,0,100.0
+Equal_Weights,11,6,5,54.54545454545454
+SquareRoot_Weights,11,9,2,81.81818181818183
+Exclude_Turbidity,11,0,11,0.0
+Leave_Out_TDS,11,11,0,100.0
+Leave_Out_Turbidity,11,0,11,0.0
+Leave_Out_Chloride,11,11,0,100.0
+Leave_Out_Total_Alkalinity,11,11,0,100.0
+Leave_Out_Total_Hardness,11,11,0,100.0
+Leave_Out_Nitrate_N,11,11,0,100.0
+Leave_Out_pH,11,11,0,100.0

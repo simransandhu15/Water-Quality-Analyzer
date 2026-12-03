@@ -1,0 +1,29 @@
+STEP 13 - DATASET ALIGNMENT AUDIT REPORT
+==========================================================
+Integrated input: integrated_water_quality.csv
+Integrated rows: 41
+Integrated columns: 75
+Detected station column: Station
+Detected date column: Data Acquisition Time
+Rows with complete station/date key: 41
+Rows missing station or date key: 0
+Rows involved in duplicate station/date keys: 0
+
+SOURCE ALIGNMENT:
+Chemical source rows: 59
+Physical source rows: 41
+Chemical rows with valid station/date: 59
+Physical rows with valid station/date: 41
+Unique chemical station/date keys: 59
+Unique physical station/date keys: 41
+Keys present in both: 41
+Chemical-only keys: 18
+Physical-only keys: 0
+
+INTERPRETATION:
+- This audit does not merge datasets or impute missing values.
+- A matching station and calendar date is only a candidate match, not proof
+  that two measurements came from the same sample/event.
+- Confirm agency, sample ID, collection time and metadata before merging.
+- Review parameter_availability_audit.csv for column-level coverage.
+- Review integrated_station_date_audit.csv for each integrated record.

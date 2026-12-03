@@ -1,0 +1,11 @@
+Feature,KNN MAE,Median MAE,Selected Method
+Electric Conductivity (μS/cm),220.0267,257.04,KNN
+Potential of Hydrogen (pH),0.2644,0.4033,KNN
+Dissolved oxygen (mg/L),2.1622,2.22,KNN
+Total Dissolved Solids (mg/L),71.9333,72.8,KNN
+Chloride (mg/L),15.4667,12.8,Median
+Total Alkalinity (mg/L as CaCO3),55.9333,61.8,KNN
+Nitrate N (mgN/L),1.6533,1.28,Median
+Total Hardness (mgCaCO3/L),28.6,32.8,KNN
+Hardness Calcium (mgCaCO3/L),25.0,36.4,KNN
+Hardness_Magnesium (mg/L as CaCO3),13.7333,14.2,KNN
